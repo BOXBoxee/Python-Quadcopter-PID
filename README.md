@@ -35,7 +35,7 @@ python3 quadcopter_pid_sim.py
 
 ![3D Quadcopter Trajectory Tracking Dashboard](quadcopter_trajectory_dashboard.png)
 
-## Sample Console Output
+## Console Output
 
 ```text
 ============================================================
